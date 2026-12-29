@@ -2,7 +2,15 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/app_db
     username: postgres
-    password: password123
+    password: postgres
   jpa:
     hibernate:
       ddl-auto: validate
+  flyway:
+    enabled: true
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
