@@ -1,0 +1,3 @@
+ALTER TABLE tb_users
+ADD COLUMN reset_token VARCHAR(100),
+ADD COLUMN reset_token_expires_at TIMESTAMP WITHOUT TIME ZONE;
